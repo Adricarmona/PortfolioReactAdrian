@@ -1,35 +1,38 @@
 import { GraduationCap, Award } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Education = () => {
+  const { t } = useLanguage();
+  
   const education = [
     {
       type: 'degree',
-      title: 'Ingeniería en Sistemas',
-      institution: 'Universidad Nacional',
-      period: '2019 - 2023',
-      description: 'Especialización en desarrollo de software y arquitectura de sistemas'
+      title: t('education1.title'),
+      institution: t('education1.institution'),
+      period: t('education1.period'),
+      description: t('education1.description')
     },
     {
       type: 'certification',
-      title: 'Node.js - The Complete Guide',
-      institution: 'Udemy',
-      period: '2023',
-      description: 'Curso completo sobre desarrollo backend con Node.js, Express y MongoDB'
+      title: t('education2.title'),
+      institution: t('education2.institution'),
+      period: t('education2.period'),
+      description: t('education2.description')
     },
     {
       type: 'certification',
-      title: 'Docker & Kubernetes',
-      institution: 'Coursera',
-      period: '2023',
-      description: 'Certificación en contenedorización y orquestación de aplicaciones'
+      title: t('education3.title'),
+      institution: t('education3.institution'),
+      period: t('education3.period'),
+      description: t('education3.description')
     },
     {
       type: 'certification',
-      title: 'PostgreSQL Database Administration',
-      institution: 'LinkedIn Learning',
-      period: '2022',
-      description: 'Administración y optimización de bases de datos PostgreSQL'
+      title: t('education4.title'),
+      institution: t('education4.institution'),
+      period: t('education4.period'),
+      description: t('education4.description')
     }
   ];
 
@@ -38,9 +41,9 @@ const Education = () => {
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto space-y-12">
           <div className="text-center space-y-4 slide-up">
-            <h2 className="text-4xl md:text-5xl font-bold">Formación</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">{t('education.title')}</h2>
             <p className="text-xl text-muted-foreground">
-              Estudios y certificaciones
+              {t('education.subtitle')}
             </p>
           </div>
 

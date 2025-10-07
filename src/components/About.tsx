@@ -1,12 +1,15 @@
 import { Code2, Database, Server, Container } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const About = () => {
+  const { t } = useLanguage();
+  
   const stack = [
-    { icon: Code2, name: 'Node.js', desc: 'Runtime principal' },
-    { icon: Server, name: 'Express', desc: 'Framework web' },
-    { icon: Database, name: 'MongoDB & PostgreSQL', desc: 'Bases de datos' },
-    { icon: Container, name: 'Docker', desc: 'Contenedorización' },
+    { icon: Code2, name: '.NET & Angular', desc: 'Backend & Frontend' },
+    { icon: Server, name: 'Java & Kotlin', desc: 'Android Development' },
+    { icon: Database, name: 'SQL Server & PostgreSQL', desc: 'Databases' },
+    { icon: Container, name: 'FastAPI & Rust', desc: 'Modern Tech' },
   ];
 
   return (
@@ -14,23 +17,37 @@ const About = () => {
       <div className="container mx-auto px-4">
         <div className="max-w-5xl mx-auto space-y-12">
           <div className="text-center space-y-4 slide-up">
-            <h2 className="text-4xl md:text-5xl font-bold">Sobre mí</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">{t('about.title')}</h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Desarrollador backend apasionado por crear soluciones eficientes y escalables
+              {t('about.subtitle')}
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="space-y-4 slide-up">
+            <div className="space-y-6 slide-up">
               <p className="text-muted-foreground leading-relaxed">
-                Soy un desarrollador backend junior con experiencia en la creación de APIs RESTful, 
-                gestión de bases de datos y desarrollo de arquitecturas escalables. Me especializo 
-                en tecnologías modernas como Node.js, Express y Docker.
+                {t('about.description')}
               </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Mi enfoque está en escribir código limpio, mantener las mejores prácticas y 
-                aprender constantemente nuevas tecnologías para mejorar mis habilidades.
-              </p>
+              <div className="grid grid-cols-3 gap-4">
+                <Card>
+                  <CardContent className="p-4 text-center">
+                    <p className="text-2xl font-bold text-primary">{t('about.experience.value')}</p>
+                    <p className="text-sm text-muted-foreground">{t('about.experience.title')}</p>
+                  </CardContent>
+                </Card>
+                <Card>
+                  <CardContent className="p-4 text-center">
+                    <p className="text-2xl font-bold text-primary">{t('about.projects.value')}</p>
+                    <p className="text-sm text-muted-foreground">{t('about.projects.title')}</p>
+                  </CardContent>
+                </Card>
+                <Card>
+                  <CardContent className="p-4 text-center">
+                    <p className="text-2xl font-bold text-primary">{t('about.technologies.value')}</p>
+                    <p className="text-sm text-muted-foreground">{t('about.technologies.title')}</p>
+                  </CardContent>
+                </Card>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-4">

@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react';
-import { Moon, Sun, Menu, X } from 'lucide-react';
+import { Moon, Sun, Menu, X, Languages } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Navbar = () => {
+  const { language, setLanguage, t } = useLanguage();
   const [isDark, setIsDark] = useState(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -24,13 +26,13 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { href: '#home', label: 'Inicio' },
-    { href: '#about', label: 'Sobre mí' },
-    { href: '#projects', label: 'Proyectos' },
-    { href: '#skills', label: 'Habilidades' },
-    { href: '#education', label: 'Estudios' },
-    { href: '#testimonials', label: 'Testimonios' },
-    { href: '#contact', label: 'Contacto' },
+    { href: '#home', label: t('nav.home') },
+    { href: '#about', label: t('nav.about') },
+    { href: '#projects', label: t('nav.projects') },
+    { href: '#skills', label: t('nav.skills') },
+    { href: '#education', label: t('nav.education') },
+    { href: '#testimonials', label: t('nav.testimonials') },
+    { href: '#contact', label: t('nav.contact') },
   ];
 
   return (
@@ -42,7 +44,7 @@ const Navbar = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <a href="#home" className="text-xl font-bold gradient-text">
-            JP
+            AC
           </a>
 
           {/* Desktop Navigation */}
@@ -59,8 +61,15 @@ const Navbar = () => {
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => setIsDark(!isDark)}
+              onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}
               className="ml-2"
+            >
+              <Languages className="h-5 w-5" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={() => setIsDark(!isDark)}
             >
               {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </Button>
@@ -68,6 +77,13 @@ const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-2 md:hidden">
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}
+            >
+              <Languages className="h-5 w-5" />
+            </Button>
             <Button
               variant="ghost"
               size="icon"

@@ -1,23 +1,26 @@
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Skills = () => {
+  const { t } = useLanguage();
+  
   const skillCategories = [
     {
-      title: 'Lenguajes',
-      skills: ['JavaScript', 'TypeScript', 'Python', 'SQL']
+      title: t('skills.backend'),
+      skills: ['.NET Core', 'C#', 'ASP.NET', 'FastAPI', 'Python', 'Rust']
     },
     {
-      title: 'Backend',
-      skills: ['Node.js', 'Express.js', 'NestJS', 'REST APIs', 'GraphQL']
+      title: t('skills.frontend'),
+      skills: ['Angular', 'TypeScript', 'JavaScript', 'RxJS', 'HTML5', 'CSS3']
     },
     {
-      title: 'Bases de Datos',
-      skills: ['MongoDB', 'PostgreSQL', 'MySQL', 'Redis']
+      title: t('skills.mobile'),
+      skills: ['Kotlin', 'Java', 'Android Studio', 'Firebase', 'Material Design']
     },
     {
-      title: 'DevOps & Tools',
-      skills: ['Docker', 'Git', 'Linux', 'Postman', 'JWT']
+      title: t('skills.tools'),
+      skills: ['SQL Server', 'PostgreSQL', 'Git', 'Docker', 'Visual Studio', 'VS Code']
     }
   ];
 
@@ -26,9 +29,9 @@ const Skills = () => {
       <div className="container mx-auto px-4">
         <div className="max-w-5xl mx-auto space-y-12">
           <div className="text-center space-y-4 slide-up">
-            <h2 className="text-4xl md:text-5xl font-bold">Habilidades</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">{t('skills.title')}</h2>
             <p className="text-xl text-muted-foreground">
-              Tecnologías y herramientas que domino
+              {t('skills.subtitle')}
             </p>
           </div>
 

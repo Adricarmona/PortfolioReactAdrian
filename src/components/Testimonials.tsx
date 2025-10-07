@@ -1,28 +1,28 @@
 import { Card, CardContent } from '@/components/ui/card';
 import { Quote } from 'lucide-react';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Testimonials = () => {
+  const { t } = useLanguage();
+  
   const testimonials = [
     {
-      name: 'María González',
-      role: 'Tech Lead',
-      company: 'TechCorp',
-      content: 'Trabajar con Juan fue muy fácil, domina Node.js y tiene gran actitud. Su código es limpio y siempre cumple con los plazos establecidos.',
+      name: t('testimonial1.author'),
+      role: t('testimonial1.role'),
+      content: t('testimonial1.text'),
       avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Maria'
     },
     {
-      name: 'Carlos Rodríguez',
-      role: 'CTO',
-      company: 'StartupXYZ',
-      content: 'Juan demostró excelentes habilidades en el desarrollo de nuestra API. Su conocimiento de bases de datos y arquitectura es impresionante.',
+      name: t('testimonial2.author'),
+      role: t('testimonial2.role'),
+      content: t('testimonial2.text'),
       avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Carlos'
     },
     {
-      name: 'Ana Martínez',
-      role: 'Product Manager',
-      company: 'DevStudio',
-      content: 'Excelente comunicación y capacidad para entender los requerimientos. Juan siempre propone soluciones eficientes y escalables.',
-      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Ana'
+      name: t('testimonial3.author'),
+      role: t('testimonial3.role'),
+      content: t('testimonial3.text'),
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Laura'
     }
   ];
 
@@ -31,9 +31,9 @@ const Testimonials = () => {
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto space-y-12">
           <div className="text-center space-y-4 slide-up">
-            <h2 className="text-4xl md:text-5xl font-bold">Testimonios</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">{t('testimonials.title')}</h2>
             <p className="text-xl text-muted-foreground">
-              Lo que dicen quienes han trabajado conmigo
+              {t('testimonials.subtitle')}
             </p>
           </div>
 
@@ -54,7 +54,7 @@ const Testimonials = () => {
                     <div>
                       <p className="font-semibold">{testimonial.name}</p>
                       <p className="text-sm text-muted-foreground">
-                        {testimonial.role} • {testimonial.company}
+                        {testimonial.role}
                       </p>
                     </div>
                   </div>

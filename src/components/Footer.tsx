@@ -1,7 +1,9 @@
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail, Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Footer = () => {
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -11,23 +13,28 @@ const Footer = () => {
           <div className="grid md:grid-cols-3 gap-8 mb-8">
             {/* Brand */}
             <div className="space-y-4">
-              <h3 className="text-2xl font-bold gradient-text">Juan Pérez</h3>
+              <h3 className="text-2xl font-bold gradient-text">Adrián Carmona</h3>
               <p className="text-sm text-muted-foreground">
-                Backend Developer Junior especializado en Node.js y tecnologías modernas.
+                {t('hero.role')}
               </p>
             </div>
 
             {/* Quick Links */}
             <div className="space-y-4">
-              <h4 className="font-semibold">Enlaces rápidos</h4>
+              <h4 className="font-semibold">{t('nav.home')}</h4>
               <nav className="flex flex-col gap-2">
-                {['Inicio', 'Proyectos', 'Habilidades', 'Contacto'].map((link) => (
+                {[
+                  { label: t('nav.home'), href: '#home' },
+                  { label: t('nav.projects'), href: '#projects' },
+                  { label: t('nav.skills'), href: '#skills' },
+                  { label: t('nav.contact'), href: '#contact' }
+                ].map((link) => (
                   <a
-                    key={link}
-                    href={`#${link.toLowerCase().replace(' ', '-')}`}
+                    key={link.href}
+                    href={link.href}
                     className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
-                    {link}
+                    {link.label}
                   </a>
                 ))}
               </nav>
@@ -35,20 +42,20 @@ const Footer = () => {
 
             {/* Social */}
             <div className="space-y-4">
-              <h4 className="font-semibold">Sígueme</h4>
+              <h4 className="font-semibold">{t('contact.title')}</h4>
               <div className="flex gap-2">
                 <Button variant="outline" size="icon" asChild>
-                  <a href="https://github.com/juanperezdev" target="_blank" rel="noopener noreferrer">
+                  <a href="https://github.com/Adricarmona" target="_blank" rel="noopener noreferrer">
                     <Github className="h-5 w-5" />
                   </a>
                 </Button>
                 <Button variant="outline" size="icon" asChild>
-                  <a href="https://linkedin.com/in/juanperezdev" target="_blank" rel="noopener noreferrer">
+                  <a href="https://www.linkedin.com/in/adriancarmonagalvez/" target="_blank" rel="noopener noreferrer">
                     <Linkedin className="h-5 w-5" />
                   </a>
                 </Button>
                 <Button variant="outline" size="icon" asChild>
-                  <a href="mailto:contacto@juanperez.dev">
+                  <a href="mailto:adrian.carmona@example.com">
                     <Mail className="h-5 w-5" />
                   </a>
                 </Button>
@@ -57,7 +64,9 @@ const Footer = () => {
           </div>
 
           <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-            <p>© {currentYear} Juan Pérez. Todos los derechos reservados.</p>
+            <p className="flex items-center justify-center gap-2">
+              © {currentYear} Adrián Carmona • {t('footer.text')} <Heart className="h-4 w-4 text-red-500 fill-red-500" /> • {t('footer.rights')}
+            </p>
           </div>
         </div>
       </div>

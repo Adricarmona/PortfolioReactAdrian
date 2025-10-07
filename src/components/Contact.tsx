@@ -1,12 +1,14 @@
 import { useState } from 'react';
-import { Mail, MapPin, Send } from 'lucide-react';
+import { Mail, MapPin, Send, Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent } from '@/components/ui/card';
 import { toast } from '@/hooks/use-toast';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Contact = () => {
+  const { t, language } = useLanguage();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -16,8 +18,8 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
-      title: "¡Mensaje enviado!",
-      description: "Gracias por contactarme. Te responderé pronto.",
+      title: t('contact.form.success.title'),
+      description: t('contact.form.success.description'),
     });
     setFormData({ name: '', email: '', message: '' });
   };
@@ -25,26 +27,34 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: Mail,
-      label: 'Email',
-      value: 'contacto@juanperez.dev',
-      href: 'mailto:contacto@juanperez.dev'
+      label: t('contact.email'),
+      value: 'adrian.carmona@example.com',
+      href: 'mailto:adrian.carmona@example.com'
+    },
+    {
+      icon: Phone,
+      label: t('contact.phone'),
+      value: '62142865',
+      href: 'tel:62142865'
     },
     {
       icon: MapPin,
-      label: 'Ubicación',
-      value: 'Buenos Aires, Argentina',
+      label: t('contact.location'),
+      value: t('contact.location.value'),
       href: null
     }
   ];
+
+  const cvUrl = language === 'es' ? '/cv-adrian-carmona-es.pdf' : '/cv-adrian-carmona-en.pdf';
 
   return (
     <section id="contact" className="py-24">
       <div className="container mx-auto px-4">
         <div className="max-w-5xl mx-auto space-y-12">
           <div className="text-center space-y-4 slide-up">
-            <h2 className="text-4xl md:text-5xl font-bold">Contacto</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">{t('contact.title')}</h2>
             <p className="text-xl text-muted-foreground">
-              ¿Tienes un proyecto en mente? ¡Hablemos!
+              {t('contact.subtitle')}
             </p>
           </div>
 
@@ -52,10 +62,9 @@ const Contact = () => {
             {/* Contact Info */}
             <div className="space-y-6">
               <div className="space-y-4">
-                <h3 className="text-2xl font-semibold">Información de contacto</h3>
+                <h3 className="text-2xl font-semibold">{t('contact.info.title')}</h3>
                 <p className="text-muted-foreground">
-                  Estoy disponible para oportunidades freelance y full-time. 
-                  No dudes en contactarme para discutir tu proyecto.
+                  {t('contact.info.description')}
                 </p>
               </div>
 
@@ -82,8 +91,8 @@ const Contact = () => {
               </div>
 
               <Button asChild className="w-full" variant="outline">
-                <a href="#" download>
-                  Descargar CV (PDF)
+                <a href={cvUrl} download>
+                  {t('contact.download.cv')}
                 </a>
               </Button>
             </div>
@@ -94,11 +103,11 @@ const Contact = () => {
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="space-y-2">
                     <label htmlFor="name" className="text-sm font-medium">
-                      Nombre
+                      {t('contact.form.name')}
                     </label>
                     <Input
                       id="name"
-                      placeholder="Tu nombre"
+                      placeholder={t('contact.form.name.placeholder')}
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       required
@@ -107,12 +116,12 @@ const Contact = () => {
 
                   <div className="space-y-2">
                     <label htmlFor="email" className="text-sm font-medium">
-                      Email
+                      {t('contact.form.email')}
                     </label>
                     <Input
                       id="email"
                       type="email"
-                      placeholder="tu@email.com"
+                      placeholder={t('contact.form.email.placeholder')}
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       required
@@ -121,11 +130,11 @@ const Contact = () => {
 
                   <div className="space-y-2">
                     <label htmlFor="message" className="text-sm font-medium">
-                      Mensaje
+                      {t('contact.form.message')}
                     </label>
                     <Textarea
                       id="message"
-                      placeholder="Cuéntame sobre tu proyecto..."
+                      placeholder={t('contact.form.message.placeholder')}
                       rows={5}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -135,7 +144,7 @@ const Contact = () => {
 
                   <Button type="submit" className="w-full">
                     <Send className="mr-2 h-4 w-4" />
-                    Enviar mensaje
+                    {t('contact.form.submit')}
                   </Button>
                 </form>
               </CardContent>

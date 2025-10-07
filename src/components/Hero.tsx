@@ -1,7 +1,10 @@
-import { ArrowDown, Download, Github, Linkedin } from 'lucide-react';
+import { ArrowDown, Github, Linkedin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 const Hero = () => {
+  const { t } = useLanguage();
+  
   return (
     <section id="home" className="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden">
       {/* Background gradient effect */}
@@ -11,40 +14,39 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center space-y-8 fade-in">
           <div className="space-y-4">
             <p className="text-sm font-medium text-muted-foreground uppercase tracking-wider">
-              Backend Developer Junior
+              {t('hero.role')}
             </p>
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-              Hola, soy{' '}
-              <span className="gradient-text">Juan Pérez</span>
+              {t('hero.greeting')}{' '}
+              <span className="gradient-text">Adrián Carmona</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
-              Desarrollador backend especializado en crear APIs robustas y escalables con Node.js, Express y bases de datos modernas.
+              {t('hero.description')}
             </p>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Button asChild size="lg" className="group">
               <a href="#projects">
-                Ver proyectos
+                {t('hero.cta.projects')}
                 <ArrowDown className="ml-2 h-4 w-4 group-hover:translate-y-1 transition-transform" />
               </a>
             </Button>
             <Button asChild variant="outline" size="lg">
               <a href="#contact">
-                <Download className="mr-2 h-4 w-4" />
-                Descargar CV
+                {t('hero.cta.contact')}
               </a>
             </Button>
           </div>
 
           <div className="flex items-center justify-center gap-4 pt-4">
             <Button variant="ghost" size="icon" asChild>
-              <a href="https://github.com/juanperezdev" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/Adricarmona" target="_blank" rel="noopener noreferrer">
                 <Github className="h-5 w-5" />
               </a>
             </Button>
             <Button variant="ghost" size="icon" asChild>
-              <a href="https://linkedin.com/in/juanperezdev" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/adriancarmonagalvez/" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="h-5 w-5" />
               </a>
             </Button>
