@@ -16,7 +16,7 @@ Aquí muestro mis proyectos, habilidades y experiencia como desarrollador.
 
 ## ⚙️ Instalación
 ```bash
-git clone https://github.com/Adricarmona/tech-canvas-space.git
+git clone https://github.com/Adricarmona/PortfolioReactAdrian.git
 cd tu-repo
 npm install
 npm run dev
