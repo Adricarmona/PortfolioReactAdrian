@@ -45,7 +45,9 @@ const Contact = () => {
     }
   ];
 
-  const cvUrl = language === 'es' ? '/cv-adrian-carmona-es.pdf' : '/cv-adrian-carmona-en.pdf';
+  const cvUrl = language === 'es' ? 
+  'https://drive.google.com/file/d/1KyLtnQUTHLYbpRsaAdNxzd_Knct0sJCS/view?usp=sharing' : 
+  'https://drive.google.com/file/d/17MnxL9NGVBLm-2fvX3PFhttcY5SsWo2C/view?usp=sharing';
 
   return (
     <section id="contact" className="py-24">

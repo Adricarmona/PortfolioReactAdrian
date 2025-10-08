@@ -41,6 +41,14 @@ const Projects = () => {
       tech: ['Html', 'CSS', 'JavaScript', 'Responsive'],
       github: 'https://github.com/Adricarmona/PokemonApi?tab=readme-ov-file',
       demo: 'https://adricarmona.github.io/PokemonApi/'
+    },
+    {
+      title: "RustGasolinaCalculo",
+      description: t('project5.description'),
+      image: 'https://raw.githubusercontent.com/Adricarmona/RustGasolinaCalculo/refs/heads/master/Imagenes/Captura%20de%20pantalla%202025-09-26%20141321.png',
+      tech: ['Rust'],
+      github: 'https://github.com/Adricarmona/RustGasolinaCalculo',
+      demo: 'https://github.com/Adricarmona/RustGasolinaCalculo'
     }
   ];
 

@@ -58,6 +58,9 @@ const translations = {
     // PokeApi
     'project4.description': 'Frontend hecho con HTML, CSS, y JavaScript, consumiendo una API REST de pokemon publica.',
     
+    // Rust Gasolina Calculo
+    'project5.description': 'Una sencilla aplicación de línea de comandos desarrollada en Rust que calcula si es más económico repostar con gasolina o alcohol según sus precios.',
+
     // Skills
     'skills.title': 'Habilidades Técnicas',
     'skills.subtitle': 'Tecnologías con las que trabajo',
@@ -179,6 +182,9 @@ const translations = {
     // PokeApi
     'project4.description': 'Frontend built with HTML, CSS, and JavaScript, consuming a public Pokémon REST API.',
     
+    // Rust Gasolina Calculo
+    'project5.description': 'A simple command-line application developed in Rust that calculates whether it is more economical to refuel with gasoline or alcohol based on their prices.',
+
     // Skills
     'skills.title': 'Technical Skills',
     'skills.subtitle': 'Technologies I work with',
