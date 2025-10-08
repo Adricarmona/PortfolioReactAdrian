@@ -21,7 +21,7 @@ const Education = () => {
       description: t('education2.description')
     },
     {
-      type: 'certification',
+      type: 'degree',
       title: t('education3.title'),
       institution: t('education3.institution'),
       period: t('education3.period'),
@@ -33,6 +33,20 @@ const Education = () => {
       institution: t('education4.institution'),
       period: t('education4.period'),
       description: t('education4.description')
+    },
+    {
+      type: 'certification',
+      title: t('education5.title'),
+      institution: t('education5.institution'),
+      period: t('education5.period'),
+      description: t('education5.description')
+    },
+    {
+      type: 'certification',
+      title: t('education6.title'),
+      institution: t('education6.institution'),
+      period: t('education6.period'),
+      description: t('education6.description')
     }
   ];
 

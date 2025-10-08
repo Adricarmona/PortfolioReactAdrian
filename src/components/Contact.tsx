@@ -34,8 +34,8 @@ const Contact = () => {
     {
       icon: Phone,
       label: t('contact.phone'),
-      value: '62142865',
-      href: 'tel:62142865'
+      value: '632142865',
+      href: 'tel:632142865'
     },
     {
       icon: MapPin,
@@ -58,7 +58,7 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid  gap-8">
             {/* Contact Info */}
             <div className="space-y-6">
               <div className="space-y-4">
@@ -96,59 +96,7 @@ const Contact = () => {
                 </a>
               </Button>
             </div>
-
-            {/* Contact Form */}
-            <Card>
-              <CardContent className="p-6">
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <div className="space-y-2">
-                    <label htmlFor="name" className="text-sm font-medium">
-                      {t('contact.form.name')}
-                    </label>
-                    <Input
-                      id="name"
-                      placeholder={t('contact.form.name.placeholder')}
-                      value={formData.name}
-                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      required
-                    />
-                  </div>
-
-                  <div className="space-y-2">
-                    <label htmlFor="email" className="text-sm font-medium">
-                      {t('contact.form.email')}
-                    </label>
-                    <Input
-                      id="email"
-                      type="email"
-                      placeholder={t('contact.form.email.placeholder')}
-                      value={formData.email}
-                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      required
-                    />
-                  </div>
-
-                  <div className="space-y-2">
-                    <label htmlFor="message" className="text-sm font-medium">
-                      {t('contact.form.message')}
-                    </label>
-                    <Textarea
-                      id="message"
-                      placeholder={t('contact.form.message.placeholder')}
-                      rows={5}
-                      value={formData.message}
-                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      required
-                    />
-                  </div>
-
-                  <Button type="submit" className="w-full">
-                    <Send className="mr-2 h-4 w-4" />
-                    {t('contact.form.submit')}
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
+            {/* Contact Form removed */}
           </div>
         </div>
       </div>

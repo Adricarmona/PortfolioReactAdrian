@@ -10,19 +10,7 @@ const Testimonials = () => {
       name: t('testimonial1.author'),
       role: t('testimonial1.role'),
       content: t('testimonial1.text'),
-      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Maria'
-    },
-    {
-      name: t('testimonial2.author'),
-      role: t('testimonial2.role'),
-      content: t('testimonial2.text'),
-      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Carlos'
-    },
-    {
-      name: t('testimonial3.author'),
-      role: t('testimonial3.role'),
-      content: t('testimonial3.text'),
-      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Laura'
+      avatar: 'https://media.licdn.com/dms/image/v2/C4D03AQFVYAt07BtEwg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1517057274534?e=1762992000&v=beta&t=XCAgON2YaY0rlvo8V9SreVGJzEp_IZJaxM-JvnJl2ok'
     }
   ];
 
@@ -37,7 +25,7 @@ const Testimonials = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-1 gap-6">
             {testimonials.map((testimonial, index) => (
               <Card key={index} className="hover-lift">
                 <CardContent className="p-6 space-y-4">

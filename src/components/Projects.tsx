@@ -11,36 +11,36 @@ const Projects = () => {
 
   const projects = [
     {
-      title: t('project1.title'),
+      title: "Electro Speed",
       description: t('project1.description'),
-      image: 'https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=400&fit=crop',
-      tech: ['.NET Core', 'SQL Server', 'JWT', 'C#'],
-      github: 'https://github.com/Adricarmona',
-      demo: '#'
+      image: 'https://github.com/Adricarmona/ElectroSpeed-ECommerce/blob/main/Imagenes/Captura%20de%20pantalla%202025-10-08%20112325.png?raw=true',
+      tech: ['.NET Core', 'MySql', 'JWT', 'C#', 'Angular', 'TypeScript', 'Stripe', 'AI', 'Blockchain', 'e-commerce', 'swagger'],
+      github: 'https://github.com/Adricarmona/ElectroSpeed-ECommerce',
+      demo: 'https://electro-speed.vercel.app/'
     },
     {
-      title: t('project2.title'),
+      title: "Imploding Racoons",
       description: t('project2.description'),
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop',
-      tech: ['Angular', 'TypeScript', 'RxJS', 'Material'],
-      github: 'https://github.com/Adricarmona',
-      demo: '#'
+      image: 'https://raw.githubusercontent.com/Adricarmona/TFG_ImplodingRacoon/refs/heads/main/recursosReadme/menu.png',
+      tech: ['.NET Core', 'MySql', 'JWT', 'C#', 'Angular', 'TypeScript', 'WebSocket', 'Mobile', 'Game', 'Kotlin', 'Android', 'Material', 'Foro'],
+      github: 'https://github.com/Adricarmona/TFG_ImplodingRacoon?tab=readme-ov-file',
+      demo: 'https://imploding-racoons.vercel.app/'
     },
     {
-      title: t('project3.title'),
+      title: "EcoRing",
       description: t('project3.description'),
-      image: 'https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?w=800&h=400&fit=crop',
-      tech: ['Kotlin', 'Android', 'Firebase', 'Material'],
-      github: 'https://github.com/Adricarmona',
-      demo: '#'
+      image: 'https://github.com/Adricarmona/ProyectoMoviles/blob/main/Captura%20de%20pantalla%202024-11-05%20233956.png?raw=true',
+      tech: ['Kotlin', 'Android', 'Jetpack Compose', 'Material', 'DataStore', 'Retrofit', 'ViewModel', 'Mobile'],
+      github: 'https://github.com/Adricarmona/ProyectoMoviles/tree/main',
+      demo: 'https://github.com/Adricarmona/ProyectoMoviles/tree/main'
     },
     {
-      title: t('project4.title'),
+      title: "PokeApi",
       description: t('project4.description'),
-      image: 'https://images.unsplash.com/photo-1633265486064-086b219458ec?w=800&h=400&fit=crop',
-      tech: ['Python', 'FastAPI', 'PostgreSQL', 'Swagger'],
-      github: 'https://github.com/Adricarmona',
-      demo: '#'
+      image: 'https://github.com/Adricarmona/PokemonApi/blob/main/image.png?raw=true',
+      tech: ['Html', 'CSS', 'JavaScript', 'Responsive'],
+      github: 'https://github.com/Adricarmona/PokemonApi?tab=readme-ov-file',
+      demo: 'https://adricarmona.github.io/PokemonApi/'
     }
   ];
 

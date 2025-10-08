@@ -8,7 +8,7 @@ const About = () => {
   const stack = [
     { icon: Code2, name: '.NET & Angular', desc: 'Backend & Frontend' },
     { icon: Server, name: 'Java & Kotlin', desc: 'Android Development' },
-    { icon: Database, name: 'SQL Server & PostgreSQL', desc: 'Databases' },
+    { icon: Database, name: 'MySQL & PostgreSQL', desc: 'Databases' },
     { icon: Container, name: 'FastAPI & Rust', desc: 'Modern Tech' },
   ];
 

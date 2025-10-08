@@ -31,36 +31,32 @@ const translations = {
     // About
     'about.title': 'Sobre mí',
     'about.subtitle': 'Conoce más sobre mi trayectoria',
-    'about.description': 'Soy un desarrollador full stack con experiencia en desarrollo backend con .NET y frontend con Angular. También he trabajado en desarrollo móvil con Java y Kotlin en Android Studio, y he explorado tecnologías como FastAPI con Python, Rust y JavaScript. Me apasiona aprender nuevas tecnologías y crear soluciones eficientes.',
+    'about.description': 'Soy un desarrollador full stack con experiencia en desarrollo backend con .NET y frontend con Angular. También he trabajado en desarrollo móvil con Java y Kotlin en Android Studio, y he explorado tecnologías como FastAPI con Python, Rust y JavaScript. Me apasiona aprender tecnologías y crear proyectos.',
     'about.experience.title': 'Experiencia',
-    'about.experience.value': '3+ años',
+    'about.experience.value': '1+ año',
     'about.projects.title': 'Proyectos',
-    'about.projects.value': '20+',
+    'about.projects.value': '5+',
     'about.technologies.title': 'Tecnologías',
     'about.technologies.value': '10+',
     
     // Projects
     'projects.title': 'Proyectos Destacados',
-    'projects.subtitle': 'Algunos de mis trabajos recientes',
+    'projects.subtitle': 'Algunos de mis trabajos destacados',
     'projects.filter.all': 'Todos',
     'projects.demo': 'Ver demo',
     'projects.code': 'Ver código',
     
-    // Project 1
-    'project1.title': 'API REST E-commerce',
-    'project1.description': 'API completa para plataforma de e-commerce con .NET Core, autenticación JWT y base de datos SQL Server.',
+    // electro speed
+    'project1.description': 'Un e-comerse hecho con .net y angular, teniendo Ia, blockchain, pasarela de pago con stripe, autenticacion con JWT y base de datos MySql.',
     
-    // Project 2
-    'project2.title': 'Sistema de Gestión Angular',
-    'project2.description': 'Aplicación SPA con Angular para gestión empresarial, con dashboard interactivo y reportes en tiempo real.',
+    // Imploding Racoons
+    'project2.description': 'Juego movil y web inspirado en exploding kittens, de manera que la web sea la mesa donde se conecten todas las aplicaciones para jugar en ella, siendo cada aplicacion un jugador y la web el host de la partida.',
     
-    // Project 3
-    'project3.title': 'App Móvil Android',
-    'project3.description': 'Aplicación nativa Android desarrollada con Kotlin, integración con Firebase y Material Design.',
+    // EcoRing
+    'project3.description': 'Aplicacion movil desarrollada con Kotlin y jetpack compose, pensada en vender llantas de vehiculos usando, dataStore, retrofit y viewModel entre otras.',
     
-    // Project 4
-    'project4.title': 'API FastAPI Python',
-    'project4.description': 'API de alto rendimiento con FastAPI, PostgreSQL y documentación automática con Swagger.',
+    // PokeApi
+    'project4.description': 'Frontend hecho con HTML, CSS, y JavaScript, consumiendo una API REST de pokemon publica.',
     
     // Skills
     'skills.title': 'Habilidades Técnicas',
@@ -74,51 +70,53 @@ const translations = {
     'education.title': 'Formación y Certificaciones',
     'education.subtitle': 'Mi trayectoria académica',
     
-    'education1.title': 'Ingeniería en Sistemas',
-    'education1.institution': 'Universidad Tecnológica',
-    'education1.period': '2018 - 2022',
-    'education1.description': 'Especialización en desarrollo de software y arquitectura de sistemas.',
+    'education1.title': 'CFGM Sistemas microinformáticos y redes',
+    'education1.institution': 'CPIFP Alan Turing',
+    'education1.period': '2019 - 2022',
+    'education1.description': 'FP donde aprendí sobre hardware, software, programación, redes y mantenimiento de equipos informáticos.',
     
-    'education2.title': 'Certificación .NET',
-    'education2.institution': 'Microsoft',
+    'education2.title': 'Curso de JavaScript para principiantes',
+    'education2.institution': 'OpenWebinars',
     'education2.period': '2022',
-    'education2.description': 'Certificación oficial en desarrollo con .NET Core y ASP.NET.',
+    'education2.description': 'Certificación de JavaScript, cubriendo desde lo básico hasta conceptos intermedios.',
     
-    'education3.title': 'Angular Avanzado',
-    'education3.institution': 'Udemy',
-    'education3.period': '2023',
-    'education3.description': 'Curso especializado en Angular, RxJS y arquitectura de aplicaciones.',
+    'education3.title': 'CFGS Desarrollo de aplicaciones multiplataforma',
+    'education3.institution': 'CPIFP Alan Turing',
+    'education3.period': '2023 - 2025',
+    'education3.description': 'FP centrado en desarrollo de aplicaciones móviles y de escritorio, aprendiendo lenguajes como Java, C#, Kotlin, Typescript, Python, entre otros. y Frameworks como .NET, Angular. También aprendí sobre bases de datos, UX/UI y metodologías ágiles. Poniendolo a prueba con varios proyectos creados en este mismo centro y de manera personal. Aprendiendo a trabajar en equipo, liderarlos y a gestionar proyectos. ',
+
+    'education4.title': 'AWS Academy Cloud Foundations',
+    'education4.institution': 'AWS Academy',
+    'education4.period': '2024',
+    'education4.description': 'Certificación en fundamentos de la nube de AWS.',
     
-    'education4.title': 'Desarrollo Android',
-    'education4.institution': 'Google',
-    'education4.period': '2023',
-    'education4.description': 'Certificación en desarrollo de aplicaciones Android con Kotlin.',
-    
+    'education5.title': 'Curso de Python3',
+    'education5.institution': 'OpenWebinars',
+    'education5.period': '2024',
+    'education5.description': 'Certificación en fundamentos de Python3.',
+
+    'education6.title': 'Curso de SOLID y patrones de diseño',
+    'education6.institution': 'OpenWebinars',
+    'education6.period': '2025',
+    'education6.description': 'Certificación en principios SOLID y patrones de diseño de software.',
+
     // Testimonials
     'testimonials.title': 'Testimonios',
     'testimonials.subtitle': 'Lo que dicen sobre mi trabajo',
-    
-    'testimonial1.text': 'Adrián es un excelente desarrollador. Su dominio de .NET y Angular es impresionante, siempre entrega código limpio y bien estructurado.',
-    'testimonial1.author': 'María García',
-    'testimonial1.role': 'Tech Lead',
-    
-    'testimonial2.text': 'Trabajar con Adrián fue genial. Su capacidad para adaptarse a diferentes tecnologías y resolver problemas complejos es notable.',
-    'testimonial2.author': 'Carlos Rodríguez',
-    'testimonial2.role': 'Project Manager',
-    
-    'testimonial3.text': 'Adrián tiene gran capacidad técnica y actitud proactiva. Siempre busca la mejor solución y es un gran compañero de equipo.',
-    'testimonial3.author': 'Laura Martínez',
-    'testimonial3.role': 'Senior Developer',
+
+    'testimonial1.text': 'Estoy convencido de que Adrián sabrá aportar valor a cualquier equipo de desarrollo backend en el que se integre, contribuyendo tanto en el plano técnico como en el humano.',
+    'testimonial1.author': 'Luciano Miguel Tobaria',
+    'testimonial1.role': 'Director PMO Hispasec',
     
     // Contact
     'contact.title': 'Contacto',
     'contact.subtitle': '¿Tienes un proyecto en mente? ¡Hablemos!',
     'contact.info.title': 'Información de contacto',
-    'contact.info.description': 'Estoy disponible para oportunidades freelance y full-time. No dudes en contactarme para discutir tu proyecto.',
+    'contact.info.description': 'Estoy disponible para full-time. No dudes en contactarme.',
     'contact.email': 'Email',
     'contact.phone': 'Teléfono',
     'contact.location': 'Ubicación',
-    'contact.location.value': 'España',
+    'contact.location.value': 'Málaga - España',
     'contact.download.cv': 'Descargar CV (PDF)',
     'contact.form.name': 'Nombre',
     'contact.form.name.placeholder': 'Tu nombre',
@@ -154,11 +152,11 @@ const translations = {
     // About
     'about.title': 'About Me',
     'about.subtitle': 'Learn more about my journey',
-    'about.description': 'I\'m a full stack developer with experience in backend development with .NET and frontend with Angular. I\'ve also worked on mobile development with Java and Kotlin in Android Studio, and explored technologies like FastAPI with Python, Rust, and JavaScript. I\'m passionate about learning new technologies and creating efficient solutions.',
+    'about.description': "I'm a full stack developer with experience in backend development with .NET and frontend with Angular. I've also worked on mobile development with Java and Kotlin in Android Studio, and explored technologies like FastAPI with Python, Rust, and JavaScript. I'm passionate about learning new technologies and creating projects.",
     'about.experience.title': 'Experience',
-    'about.experience.value': '3+ years',
+    'about.experience.value': '1+ year',
     'about.projects.title': 'Projects',
-    'about.projects.value': '20+',
+    'about.projects.value': '5+',
     'about.technologies.title': 'Technologies',
     'about.technologies.value': '10+',
     
@@ -169,21 +167,17 @@ const translations = {
     'projects.demo': 'View demo',
     'projects.code': 'View code',
     
-    // Project 1
-    'project1.title': 'E-commerce REST API',
-    'project1.description': 'Complete API for e-commerce platform with .NET Core, JWT authentication, and SQL Server database.',
+    // electro speed
+    'project1.description': 'Un e-comerse hecho con .net y angular, teniendo Ia, blockchain, pasarela de pago con stripe, autenticacion con JWT y base de datos MySql.',
     
-    // Project 2
-    'project2.title': 'Angular Management System',
-    'project2.description': 'SPA application with Angular for business management, featuring interactive dashboard and real-time reports.',
+    // Imploding Racoons
+    'project2.description': 'Mobile and web game inspired by Exploding Kittens, where the website acts as the table connecting all apps to play together, each app being a player and the website hosting the game.',
     
-    // Project 3
-    'project3.title': 'Android Mobile App',
-    'project3.description': 'Native Android application developed with Kotlin, Firebase integration, and Material Design.',
+    // EcoRing
+    'project3.description': 'Mobile application developed with Kotlin and Jetpack Compose, designed for selling vehicle tires using DataStore, Retrofit, ViewModel, among others.',
     
-    // Project 4
-    'project4.title': 'FastAPI Python API',
-    'project4.description': 'High-performance API with FastAPI, PostgreSQL, and automatic documentation with Swagger.',
+    // PokeApi
+    'project4.description': 'Frontend built with HTML, CSS, and JavaScript, consuming a public Pokémon REST API.',
     
     // Skills
     'skills.title': 'Technical Skills',
@@ -197,41 +191,43 @@ const translations = {
     'education.title': 'Education and Certifications',
     'education.subtitle': 'My academic journey',
     
-    'education1.title': 'Systems Engineering',
-    'education1.institution': 'Technology University',
-    'education1.period': '2018 - 2022',
-    'education1.description': 'Specialization in software development and systems architecture.',
+    'education1.title': 'Intermediate Vocational Training in Microcomputer Systems and Networks',
+    'education1.institution': 'CPIFP Alan Turing',
+    'education1.period': '2019 - 2022',
+    'education1.description': 'Vocational training where I learned about hardware, software, programming, networks, and computer maintenance.',
     
-    'education2.title': '.NET Certification',
-    'education2.institution': 'Microsoft',
+    'education2.title': 'JavaScript Course for Beginners',
+    'education2.institution': 'OpenWebinars',
     'education2.period': '2022',
-    'education2.description': 'Official certification in .NET Core and ASP.NET development.',
+    'education2.description': 'JavaScript certification, covering basics to intermediate concepts.',
     
-    'education3.title': 'Advanced Angular',
-    'education3.institution': 'Udemy',
-    'education3.period': '2023',
-    'education3.description': 'Specialized course in Angular, RxJS, and application architecture.',
+    'education3.title': 'Advanced Vocational Training in Multiplatform Application Development',
+    'education3.institution': 'CPIFP Alan Turing',
+    'education3.period': '2023 - 2025',
+    'education3.description': 'Vocational training focused on mobile and desktop application development, learning languages such as Java, C#, Kotlin, Typescript, Python, among others, and frameworks like .NET and Angular. I also learned about databases, UX/UI, and agile methodologies, putting it into practice with several projects created at the center and personally. Learned to work in teams, lead them, and manage projects.',
     
-    'education4.title': 'Android Development',
-    'education4.institution': 'Google',
-    'education4.period': '2023',
-    'education4.description': 'Certification in Android app development with Kotlin.',
+    'education4.title': 'AWS Academy Cloud Foundations',
+    'education4.institution': 'AWS Academy',
+    'education4.period': '2024',
+    'education4.description': 'Certification in AWS Cloud Foundations.',
     
+    'education5.title': 'Python3 Course',
+    'education5.institution': 'OpenWebinars',
+    'education5.period': '2024',
+    'education5.description': 'Certification in Python3 fundamentals.',
+    
+    'education6.title': 'SOLID Principles and Design Patterns Course',
+    'education6.institution': 'OpenWebinars',
+    'education6.period': '2025',
+    'education6.description': 'Certification in SOLID principles and software design patterns.',
+
     // Testimonials
     'testimonials.title': 'Testimonials',
     'testimonials.subtitle': 'What people say about my work',
     
     'testimonial1.text': 'Adrián is an excellent developer. His mastery of .NET and Angular is impressive, always delivering clean and well-structured code.',
-    'testimonial1.author': 'María García',
-    'testimonial1.role': 'Tech Lead',
-    
-    'testimonial2.text': 'Working with Adrián was great. His ability to adapt to different technologies and solve complex problems is remarkable.',
-    'testimonial2.author': 'Carlos Rodríguez',
-    'testimonial2.role': 'Project Manager',
-    
-    'testimonial3.text': 'Adrián has great technical ability and proactive attitude. He always seeks the best solution and is a great team player.',
-    'testimonial3.author': 'Laura Martínez',
-    'testimonial3.role': 'Senior Developer',
+    'testimonial1.author': 'Luciano Miguel Tobaria',
+    'testimonial1.role': 'Director PMO Hispasec',
     
     // Contact
     'contact.title': 'Contact',
@@ -241,7 +237,7 @@ const translations = {
     'contact.email': 'Email',
     'contact.phone': 'Phone',
     'contact.location': 'Location',
-    'contact.location.value': 'Spain',
+    'contact.location.value': 'Malaga - Spain',
     'contact.download.cv': 'Download CV (PDF)',
     'contact.form.name': 'Name',
     'contact.form.name.placeholder': 'Your name',

@@ -12,15 +12,15 @@ const Skills = () => {
     },
     {
       title: t('skills.frontend'),
-      skills: ['Angular', 'TypeScript', 'JavaScript', 'RxJS', 'HTML5', 'CSS3']
+      skills: ['Angular', 'TypeScript', 'JavaScript', 'React', 'HTML5', 'CSS3']
     },
     {
       title: t('skills.mobile'),
-      skills: ['Kotlin', 'Java', 'Android Studio', 'Firebase', 'Material Design']
+      skills: ['Kotlin', 'Java', 'Android Studio', 'Jetpack Compose', 'Material Design', 'XML']
     },
     {
       title: t('skills.tools'),
-      skills: ['SQL Server', 'PostgreSQL', 'Git', 'Docker', 'Visual Studio', 'VS Code']
+      skills: ['MySQL', 'PostgreSQL', 'Git', 'Docker', 'Visual Studio', 'VS Code', 'Postman', 'Figma', 'Swagger', 'Odoo']
     }
   ];
 
