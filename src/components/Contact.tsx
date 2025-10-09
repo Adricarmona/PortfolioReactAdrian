@@ -28,8 +28,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: t('contact.email'),
-      value: 'adrian.carmona@example.com',
-      href: 'mailto:adrian.carmona@example.com'
+      value: 'adricarmonagalvez@gmail.com',
+      href: 'mailto:adricarmonagalvez@gmail.com'
     },
     {
       icon: Phone,
