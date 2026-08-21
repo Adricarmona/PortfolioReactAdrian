@@ -72,6 +72,8 @@ const translations = {
     // Education
     'education.title': 'Formación y Certificaciones',
     'education.subtitle': 'Mi trayectoria académica',
+    'education.training.title': 'Formación',
+    'education.certifications.title': 'Certificaciones',
     
     'education1.title': 'CFGM Sistemas microinformáticos y redes',
     'education1.institution': 'CPIFP Alan Turing',
@@ -88,20 +90,40 @@ const translations = {
     'education3.period': '2023 - 2025',
     'education3.description': 'FP centrado en desarrollo de aplicaciones móviles y de escritorio, aprendiendo lenguajes como Java, C#, Kotlin, Typescript, Python, entre otros. y Frameworks como .NET, Angular. También aprendí sobre bases de datos, UX/UI y metodologías ágiles. Poniendolo a prueba con varios proyectos creados en este mismo centro y de manera personal. Aprendiendo a trabajar en equipo, liderarlos y a gestionar proyectos. ',
 
-    'education4.title': 'AWS Academy Cloud Foundations',
+    'education4.title': 'Cloud Foundations',
     'education4.institution': 'AWS Academy',
     'education4.period': '2024',
     'education4.description': 'Certificación en fundamentos de la nube de AWS.',
     
-    'education5.title': 'Curso de Python3',
-    'education5.institution': 'OpenWebinars',
-    'education5.period': '2024',
-    'education5.description': 'Certificación en fundamentos de Python3.',
+    'education5.title': 'Cloud Operations',
+    'education5.institution': 'AWS Academy',
+    'education5.period': '2025',
+    'education5.description': 'Certificación en operaciones y gestión de recursos en la nube de AWS.',
 
-    'education6.title': 'Curso de SOLID y patrones de diseño',
-    'education6.institution': 'OpenWebinars',
+    'education6.title': 'Machine Learning Foundations',
+    'education6.institution': 'AWS Academy',
     'education6.period': '2025',
-    'education6.description': 'Certificación en principios SOLID y patrones de diseño de software.',
+    'education6.description': 'Certificación en fundamentos de machine learning y analítica aplicada en AWS.',
+
+    'education7.title': 'Generative AI Foundations',
+    'education7.institution': 'AWS Academy',
+    'education7.period': '2025',
+    'education7.description': 'Certificación en fundamentos de inteligencia artificial generativa y sus aplicaciones prácticas en la nube.',
+
+    'education8.title': 'Curso de Python3',
+    'education8.institution': 'OpenWebinars',
+    'education8.period': '2024',
+    'education8.description': 'Certificación en fundamentos de Python3.',
+
+    'education9.title': 'Curso de SOLID y patrones de diseño',
+    'education9.institution': 'OpenWebinars',
+    'education9.period': '2025',
+    'education9.description': 'Certificación en principios SOLID y patrones de diseño de software.',
+
+    'education10.title': 'GECEGS en Inteligencia Artificial y Big Data',
+    'education10.institution': 'MEDAC',
+    'education10.period': '2026',
+    'education10.description': 'Formación especializada en inteligencia artificial y big data, enfocada en análisis de datos, aprendizaje automático y tecnologías actuales del sector.',
 
     // Testimonials
     'testimonials.title': 'Testimonios',
@@ -196,6 +218,8 @@ const translations = {
     // Education
     'education.title': 'Education and Certifications',
     'education.subtitle': 'My academic journey',
+    'education.training.title': 'Education',
+    'education.certifications.title': 'Certifications',
     
     'education1.title': 'Intermediate Vocational Training in Microcomputer Systems and Networks',
     'education1.institution': 'CPIFP Alan Turing',
@@ -212,20 +236,40 @@ const translations = {
     'education3.period': '2023 - 2025',
     'education3.description': 'Vocational training focused on mobile and desktop application development, learning languages such as Java, C#, Kotlin, Typescript, Python, among others, and frameworks like .NET and Angular. I also learned about databases, UX/UI, and agile methodologies, putting it into practice with several projects created at the center and personally. Learned to work in teams, lead them, and manage projects.',
     
-    'education4.title': 'AWS Academy Cloud Foundations',
+    'education4.title': 'Cloud Foundations',
     'education4.institution': 'AWS Academy',
     'education4.period': '2024',
-    'education4.description': 'Certification in AWS Cloud Foundations.',
+    'education4.description': 'Certification in AWS cloud fundamentals.',
     
-    'education5.title': 'Python3 Course',
-    'education5.institution': 'OpenWebinars',
-    'education5.period': '2024',
-    'education5.description': 'Certification in Python3 fundamentals.',
-    
-    'education6.title': 'SOLID Principles and Design Patterns Course',
-    'education6.institution': 'OpenWebinars',
+    'education5.title': 'Cloud Operations',
+    'education5.institution': 'AWS Academy',
+    'education5.period': '2025',
+    'education5.description': 'Certification in cloud operations and AWS resource management.',
+
+    'education6.title': 'Machine Learning Foundations',
+    'education6.institution': 'AWS Academy',
     'education6.period': '2025',
-    'education6.description': 'Certification in SOLID principles and software design patterns.',
+    'education6.description': 'Certification in machine learning foundations and applied analytics on AWS.',
+
+    'education7.title': 'Generative AI Foundations',
+    'education7.institution': 'AWS Academy',
+    'education7.period': '2025',
+    'education7.description': 'Certification in generative AI fundamentals and practical cloud applications.',
+
+    'education8.title': 'Python3 Course',
+    'education8.institution': 'OpenWebinars',
+    'education8.period': '2024',
+    'education8.description': 'Certification in Python3 fundamentals.',
+    
+    'education9.title': 'SOLID Principles and Design Patterns Course',
+    'education9.institution': 'OpenWebinars',
+    'education9.period': '2025',
+    'education9.description': 'Certification in SOLID principles and software design patterns.',
+
+    'education10.title': 'GECEGS in Artificial Intelligence and Big Data',
+    'education10.institution': 'MEDAC',
+    'education10.period': '2026',
+    'education10.description': 'Specialized training in artificial intelligence and big data, focused on data analysis, machine learning, and current technologies in the sector.',
 
     // Testimonials
     'testimonials.title': 'Testimonials',
