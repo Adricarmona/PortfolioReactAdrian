@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Heart } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/contexts/LanguageContext';
 
@@ -65,7 +65,7 @@ const Footer = () => {
 
           <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
             <p className="flex items-center justify-center gap-2">
-              © {currentYear} Adrián Carmona • {t('footer.text')} <Heart className="h-4 w-4 text-red-500 fill-red-500" /> • {t('footer.rights')}
+              © {currentYear} Adrián Carmona
             </p>
           </div>
         </div>

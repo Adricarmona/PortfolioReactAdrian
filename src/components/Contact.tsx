@@ -45,9 +45,7 @@ const Contact = () => {
     }
   ];
 
-  const cvUrl = language === 'es' ? 
-  'https://drive.google.com/file/d/1KyLtnQUTHLYbpRsaAdNxzd_Knct0sJCS/view?usp=sharing' : 
-  'https://drive.google.com/file/d/17MnxL9NGVBLm-2fvX3PFhttcY5SsWo2C/view?usp=sharing';
+  const cvUrl = 'https://drive.google.com/drive/folders/1pBQQa8pOGv58BcV5ikQor68XsbGPMuDL?usp=sharing';
 
   return (
     <section id="contact" className="py-24">
