@@ -1,5 +1,5 @@
 import { Card, CardContent } from '@/components/ui/card';
-import { Quote } from 'lucide-react';
+import { Quote, User } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const Testimonials = () => {
@@ -9,8 +9,7 @@ const Testimonials = () => {
     {
       name: t('testimonial1.author'),
       role: t('testimonial1.role'),
-      content: t('testimonial1.text'),
-      avatar: 'https://media.licdn.com/dms/image/v2/C4D03AQFVYAt07BtEwg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1517057274534?e=1762992000&v=beta&t=XCAgON2YaY0rlvo8V9SreVGJzEp_IZJaxM-JvnJl2ok'
+      content: t('testimonial1.text')
     }
   ];
 
@@ -34,11 +33,9 @@ const Testimonials = () => {
                     "{testimonial.content}"
                   </p>
                   <div className="flex items-center gap-4">
-                    <img 
-                      src={testimonial.avatar} 
-                      alt={testimonial.name}
-                      className="w-12 h-12 rounded-full"
-                    />
+                    <div className="flex w-12 h-12 items-center justify-center rounded-full bg-primary/10" aria-hidden="true">
+                      <User className="h-6 w-6 text-primary" />
+                    </div>
                     <div>
                       <p className="font-semibold">{testimonial.name}</p>
                       <p className="text-sm text-muted-foreground">
