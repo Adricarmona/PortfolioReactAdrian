@@ -91,7 +91,7 @@ const Contact = () => {
               </div>
 
               <Button asChild className="w-full" variant="outline">
-                <a href={cvUrl} download>
+                <a href={cvUrl} target="_blank" rel="noopener noreferrer">
                   {t('contact.download.cv')}
                 </a>
               </Button>
