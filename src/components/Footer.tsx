@@ -55,7 +55,7 @@ const Footer = () => {
                   </a>
                 </Button>
                 <Button variant="outline" size="icon" asChild>
-                  <a href="mailto:adrian.carmona@example.com">
+                  <a href="mailto:adricarmonagalvez@gmail.com">
                     <Mail className="h-5 w-5" />
                   </a>
                 </Button>
