@@ -20,6 +20,11 @@ const translations = {
     'nav.education': 'Estudios',
     'nav.testimonials': 'Testimonios',
     'nav.contact': 'Contacto',
+    'a11y.language': 'Cambiar idioma',
+    'a11y.theme': 'Cambiar tema',
+    'a11y.openMenu': 'Abrir menú',
+    'a11y.closeMenu': 'Cerrar menú',
+    'a11y.email': 'Correo',
     
     // Hero
     'hero.greeting': '¡Hola! Soy',
@@ -166,6 +171,11 @@ const translations = {
     'nav.education': 'Education',
     'nav.testimonials': 'Testimonials',
     'nav.contact': 'Contact',
+    'a11y.language': 'Switch language',
+    'a11y.theme': 'Switch theme',
+    'a11y.openMenu': 'Open menu',
+    'a11y.closeMenu': 'Close menu',
+    'a11y.email': 'Email',
     
     // Hero
     'hero.greeting': 'Hi! I\'m',

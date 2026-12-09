@@ -41,13 +41,13 @@ const Hero = () => {
 
           <div className="flex items-center justify-center gap-4 pt-4">
             <Button variant="ghost" size="icon" asChild>
-              <a href="https://github.com/Adricarmona" target="_blank" rel="noopener noreferrer">
-                <Github className="h-5 w-5" />
+              <a href="https://github.com/Adricarmona" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <Github className="h-5 w-5" aria-hidden="true" />
               </a>
             </Button>
             <Button variant="ghost" size="icon" asChild>
-              <a href="https://www.linkedin.com/in/adriancarmonagalvez/" target="_blank" rel="noopener noreferrer">
-                <Linkedin className="h-5 w-5" />
+              <a href="https://www.linkedin.com/in/adriancarmonagalvez/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <Linkedin className="h-5 w-5" aria-hidden="true" />
               </a>
             </Button>
           </div>

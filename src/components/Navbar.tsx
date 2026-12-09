@@ -28,6 +28,7 @@ const Navbar = () => {
   const navLinks = [
     { href: '#home', label: t('nav.home') },
     { href: '#about', label: t('nav.about') },
+    { href: '#experience', label: t('nav.experience') },
     { href: '#projects', label: t('nav.projects') },
     { href: '#skills', label: t('nav.skills') },
     { href: '#education', label: t('nav.education') },
@@ -63,15 +64,17 @@ const Navbar = () => {
               size="icon"
               onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}
               className="ml-2"
+              aria-label={t('a11y.language')}
             >
-              <Languages className="h-5 w-5" />
+              <Languages className="h-5 w-5" aria-hidden="true" />
             </Button>
             <Button
               variant="ghost"
               size="icon"
               onClick={() => setIsDark(!isDark)}
+              aria-label={t('a11y.theme')}
             >
-              {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+              {isDark ? <Sun className="h-5 w-5" aria-hidden="true" /> : <Moon className="h-5 w-5" aria-hidden="true" />}
             </Button>
           </div>
 
@@ -81,22 +84,26 @@ const Navbar = () => {
               variant="ghost"
               size="icon"
               onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}
+              aria-label={t('a11y.language')}
             >
-              <Languages className="h-5 w-5" />
+              <Languages className="h-5 w-5" aria-hidden="true" />
             </Button>
             <Button
               variant="ghost"
               size="icon"
               onClick={() => setIsDark(!isDark)}
+              aria-label={t('a11y.theme')}
             >
-              {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+              {isDark ? <Sun className="h-5 w-5" aria-hidden="true" /> : <Moon className="h-5 w-5" aria-hidden="true" />}
             </Button>
             <Button
               variant="ghost"
               size="icon"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label={t(isMenuOpen ? 'a11y.closeMenu' : 'a11y.openMenu')}
+              aria-expanded={isMenuOpen}
             >
-              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              {isMenuOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
             </Button>
           </div>
         </div>

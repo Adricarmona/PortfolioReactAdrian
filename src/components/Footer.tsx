@@ -45,18 +45,18 @@ const Footer = () => {
               <h4 className="font-semibold">{t('contact.title')}</h4>
               <div className="flex gap-2">
                 <Button variant="outline" size="icon" asChild>
-                  <a href="https://github.com/Adricarmona" target="_blank" rel="noopener noreferrer">
-                    <Github className="h-5 w-5" />
+                  <a href="https://github.com/Adricarmona" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <Github className="h-5 w-5" aria-hidden="true" />
                   </a>
                 </Button>
                 <Button variant="outline" size="icon" asChild>
-                  <a href="https://www.linkedin.com/in/adriancarmonagalvez/" target="_blank" rel="noopener noreferrer">
-                    <Linkedin className="h-5 w-5" />
+                  <a href="https://www.linkedin.com/in/adriancarmonagalvez/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <Linkedin className="h-5 w-5" aria-hidden="true" />
                   </a>
                 </Button>
                 <Button variant="outline" size="icon" asChild>
-                  <a href="mailto:adricarmonagalvez@gmail.com">
-                    <Mail className="h-5 w-5" />
+                  <a href="mailto:adricarmonagalvez@gmail.com" aria-label={t('a11y.email')}>
+                    <Mail className="h-5 w-5" aria-hidden="true" />
                   </a>
                 </Button>
               </div>
