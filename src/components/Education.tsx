@@ -9,17 +9,10 @@ const Education = () => {
   const education = [
     {
       type: 'degree',
-      title: t('education1.title'),
-      institution: t('education1.institution'),
-      period: t('education1.period'),
-      description: t('education1.description')
-    },
-    {
-      type: 'certification',
-      title: t('education2.title'),
-      institution: t('education2.institution'),
-      period: t('education2.period'),
-      description: t('education2.description')
+      title: t('education10.title'),
+      institution: t('education10.institution'),
+      period: t('education10.period'),
+      description: t('education10.description')
     },
     {
       type: 'degree',
@@ -29,11 +22,32 @@ const Education = () => {
       description: t('education3.description')
     },
     {
+      type: 'degree',
+      title: t('education11.title'),
+      institution: t('education11.institution'),
+      period: t('education11.period'),
+      description: t('education11.description')
+    },
+    {
+      type: 'degree',
+      title: t('education1.title'),
+      institution: t('education1.institution'),
+      period: t('education1.period'),
+      description: t('education1.description')
+    },
+    {
+      type: 'degree',
+      title: t('education12.title'),
+      institution: t('education12.institution'),
+      period: t('education12.period'),
+      description: t('education12.description')
+    },
+    {
       type: 'certification',
-      title: t('education4.title'),
-      institution: t('education4.institution'),
-      period: t('education4.period'),
-      description: t('education4.description')
+      title: t('education13.title'),
+      institution: t('education13.institution'),
+      period: t('education13.period'),
+      description: t('education13.description')
     },
     {
       type: 'certification',
@@ -58,6 +72,13 @@ const Education = () => {
     },
     {
       type: 'certification',
+      title: t('education9.title'),
+      institution: t('education9.institution'),
+      period: t('education9.period'),
+      description: t('education9.description')
+    },
+    {
+      type: 'certification',
       title: t('education8.title'),
       institution: t('education8.institution'),
       period: t('education8.period'),
@@ -65,22 +86,29 @@ const Education = () => {
     },
     {
       type: 'certification',
-      title: t('education9.title'),
-      institution: t('education9.institution'),
-      period: t('education9.period'),
-      description: t('education9.description')
+      title: t('education4.title'),
+      institution: t('education4.institution'),
+      period: t('education4.period'),
+      description: t('education4.description')
     },
     {
-      type: 'degree',
-      title: t('education10.title'),
-      institution: t('education10.institution'),
-      period: t('education10.period'),
-      description: t('education10.description')
+      type: 'certification',
+      title: t('education14.title'),
+      institution: t('education14.institution'),
+      period: t('education14.period'),
+      description: t('education14.description')
+    },
+    {
+      type: 'certification',
+      title: t('education2.title'),
+      institution: t('education2.institution'),
+      period: t('education2.period'),
+      description: t('education2.description')
     }
   ];
 
-  const training = education.filter((item) => item.institution === 'CPIFP Alan Turing' || item.institution === 'MEDAC');
-  const certifications = education.filter((item) => item.institution !== 'CPIFP Alan Turing' && item.institution !== 'MEDAC');
+  const training = education.filter((item) => item.type === 'degree');
+  const certifications = education.filter((item) => item.type === 'certification');
 
   const renderItems = (items: typeof education) => (
     <div className="relative space-y-4 pt-1">

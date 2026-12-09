@@ -15,6 +15,7 @@ const translations = {
     // Navbar
     'nav.home': 'Inicio',
     'nav.about': 'Sobre mí',
+    'nav.experience': 'Experiencia',
     'nav.projects': 'Proyectos',
     'nav.skills': 'Habilidades',
     'nav.education': 'Estudios',
@@ -43,6 +44,34 @@ const translations = {
     'about.projects.value': '5+',
     'about.technologies.title': 'Tecnologías',
     'about.technologies.value': '10+',
+
+    // Experience
+    'experience.title': 'Experiencia',
+    'experience.subtitle': 'Mi trayectoria profesional',
+
+    'experience1.role': 'Desarrollador de aplicaciones junior, administrador de sistemas y soporte técnico',
+    'experience1.company': 'Pangea Gestión',
+    'experience1.period': 'dic 2025 - actualidad',
+    'experience1.location': 'Málaga, España · Presencial',
+    'experience1.description': 'Desarrollo de aplicaciones en el equipo de Pangea para Pangea Vida Plena. Soporte técnico a usuarios de Pangea y del equipo Sidi, además de administración de sistemas. Trabajo con Windev y WLanguage.',
+
+    'experience2.role': 'Becario de desarrollo de programas',
+    'experience2.company': 'Hispasec',
+    'experience2.period': 'ene 2025 - jun 2025',
+    'experience2.location': 'Málaga, España · Presencial',
+    'experience2.description': 'Prácticas de 6 meses en el equipo de desarrollo de software de Hispasec.',
+
+    'experience3.role': 'Becario de desarrollo de programas',
+    'experience3.company': 'Hispasec',
+    'experience3.period': 'mar 2024 - may 2024',
+    'experience3.location': 'Málaga, España · Presencial',
+    'experience3.description': 'Prácticas de 3 meses de desarrollo de programas, trabajando con Android Studio y GIMP.',
+
+    'experience4.role': 'Técnico de mantenimiento',
+    'experience4.company': 'ANOVO',
+    'experience4.period': 'sept 2022 - dic 2022',
+    'experience4.location': 'Málaga, España',
+    'experience4.description': 'Prácticas de mantenimiento y reparación de equipos informáticos.',
     
     // Projects
     'projects.title': 'Proyectos Destacados',
@@ -81,7 +110,7 @@ const translations = {
     'education.certifications.title': 'Certificaciones',
     
     'education1.title': 'CFGM Sistemas microinformáticos y redes',
-    'education1.institution': 'CPIFP Alan Turing',
+    'education1.institution': 'IES FP Campanillas',
     'education1.period': '2019 - 2022',
     'education1.description': 'FP donde aprendí sobre hardware, software, programación, redes y mantenimiento de equipos informáticos.',
     
@@ -102,20 +131,20 @@ const translations = {
     
     'education5.title': 'Cloud Operations',
     'education5.institution': 'AWS Academy',
-    'education5.period': '2025',
+    'education5.period': '2026',
     'education5.description': 'Certificación en operaciones y gestión de recursos en la nube de AWS.',
 
     'education6.title': 'Machine Learning Foundations',
     'education6.institution': 'AWS Academy',
-    'education6.period': '2025',
+    'education6.period': '2026',
     'education6.description': 'Certificación en fundamentos de machine learning y analítica aplicada en AWS.',
 
     'education7.title': 'Generative AI Foundations',
     'education7.institution': 'AWS Academy',
-    'education7.period': '2025',
+    'education7.period': '2026',
     'education7.description': 'Certificación en fundamentos de inteligencia artificial generativa y sus aplicaciones prácticas en la nube.',
 
-    'education8.title': 'Curso de Python3',
+    'education8.title': 'Curso de Python3 desde cero',
     'education8.institution': 'OpenWebinars',
     'education8.period': '2024',
     'education8.description': 'Certificación en fundamentos de Python3.',
@@ -125,10 +154,30 @@ const translations = {
     'education9.period': '2025',
     'education9.description': 'Certificación en principios SOLID y patrones de diseño de software.',
 
-    'education10.title': 'GECEGS en Inteligencia Artificial y Big Data',
+    'education10.title': 'Curso de Especialización de FP en Inteligencia Artificial y Big Data',
     'education10.institution': 'MEDAC',
-    'education10.period': '2026',
+    'education10.period': 'feb 2026 - jun 2026',
     'education10.description': 'Formación especializada en inteligencia artificial y big data, enfocada en análisis de datos, aprendizaje automático y tecnologías actuales del sector.',
+
+    'education11.title': 'Programación',
+    'education11.institution': '42 Málaga',
+    'education11.period': '2023',
+    'education11.description': 'Programa intensivo de programación basado en proyectos y aprendizaje entre iguales.',
+
+    'education12.title': 'Educación Secundaria Obligatoria (ESO)',
+    'education12.institution': 'IES Valle del Azahar',
+    'education12.period': '2015 - 2020',
+    'education12.description': 'Titulación de Educación Secundaria Obligatoria.',
+
+    'education13.title': 'Curso de iniciación al desarrollo con IA',
+    'education13.institution': 'BIG school',
+    'education13.period': '2026',
+    'education13.description': 'Curso de introducción al desarrollo de software con inteligencia artificial y Claude Code.',
+
+    'education14.title': 'Aptis ESOL International Certificate B2',
+    'education14.institution': 'British Council',
+    'education14.period': '2023',
+    'education14.description': 'Certificado oficial de nivel B2 de inglés.',
 
     // Testimonials
     'testimonials.title': 'Testimonios',
@@ -166,6 +215,7 @@ const translations = {
     // Navbar
     'nav.home': 'Home',
     'nav.about': 'About',
+    'nav.experience': 'Experience',
     'nav.projects': 'Projects',
     'nav.skills': 'Skills',
     'nav.education': 'Education',
@@ -194,6 +244,34 @@ const translations = {
     'about.projects.value': '5+',
     'about.technologies.title': 'Technologies',
     'about.technologies.value': '10+',
+
+    // Experience
+    'experience.title': 'Experience',
+    'experience.subtitle': 'My professional journey',
+
+    'experience1.role': 'Junior Application Developer, Systems Administrator and Technical Support',
+    'experience1.company': 'Pangea Gestión',
+    'experience1.period': 'Dec 2025 - Present',
+    'experience1.location': 'Málaga, Spain · On-site',
+    'experience1.description': 'Application development on the Pangea team for Pangea Vida Plena. Technical support for Pangea users and the Sidi team, as well as systems administration. Working with Windev and WLanguage.',
+
+    'experience2.role': 'Software Development Intern',
+    'experience2.company': 'Hispasec',
+    'experience2.period': 'Jan 2025 - Jun 2025',
+    'experience2.location': 'Málaga, Spain · On-site',
+    'experience2.description': 'Six-month internship on Hispasec\'s software development team.',
+
+    'experience3.role': 'Software Development Intern',
+    'experience3.company': 'Hispasec',
+    'experience3.period': 'Mar 2024 - May 2024',
+    'experience3.location': 'Málaga, Spain · On-site',
+    'experience3.description': 'Three-month internship in software development, working with Android Studio and GIMP.',
+
+    'experience4.role': 'Maintenance Technician',
+    'experience4.company': 'ANOVO',
+    'experience4.period': 'Sep 2022 - Dec 2022',
+    'experience4.location': 'Málaga, Spain',
+    'experience4.description': 'Internship in computer equipment maintenance and repair.',
     
     // Projects
     'projects.title': 'Featured Projects',
@@ -253,20 +331,20 @@ const translations = {
     
     'education5.title': 'Cloud Operations',
     'education5.institution': 'AWS Academy',
-    'education5.period': '2025',
+    'education5.period': '2026',
     'education5.description': 'Certification in cloud operations and AWS resource management.',
 
     'education6.title': 'Machine Learning Foundations',
     'education6.institution': 'AWS Academy',
-    'education6.period': '2025',
+    'education6.period': '2026',
     'education6.description': 'Certification in machine learning foundations and applied analytics on AWS.',
 
     'education7.title': 'Generative AI Foundations',
     'education7.institution': 'AWS Academy',
-    'education7.period': '2025',
+    'education7.period': '2026',
     'education7.description': 'Certification in generative AI fundamentals and practical cloud applications.',
 
-    'education8.title': 'Python3 Course',
+    'education8.title': 'Python3 Course from Scratch',
     'education8.institution': 'OpenWebinars',
     'education8.period': '2024',
     'education8.description': 'Certification in Python3 fundamentals.',
@@ -276,10 +354,30 @@ const translations = {
     'education9.period': '2025',
     'education9.description': 'Certification in SOLID principles and software design patterns.',
 
-    'education10.title': 'GECEGS in Artificial Intelligence and Big Data',
+    'education10.title': 'Specialization Course in Artificial Intelligence and Big Data',
     'education10.institution': 'MEDAC',
-    'education10.period': '2026',
+    'education10.period': 'Feb 2026 - Jun 2026',
     'education10.description': 'Specialized training in artificial intelligence and big data, focused on data analysis, machine learning, and current technologies in the sector.',
+
+    'education11.title': 'Computer Programming',
+    'education11.institution': '42 Málaga',
+    'education11.period': '2023',
+    'education11.description': 'Intensive project-based programming program built on peer-to-peer learning.',
+
+    'education12.title': 'Compulsory Secondary Education (ESO)',
+    'education12.institution': 'IES Valle del Azahar',
+    'education12.period': '2015 - 2020',
+    'education12.description': 'Compulsory secondary education qualification.',
+
+    'education13.title': 'Introduction to AI-Assisted Development Course',
+    'education13.institution': 'BIG school',
+    'education13.period': '2026',
+    'education13.description': 'Introductory course on software development with artificial intelligence and Claude Code.',
+
+    'education14.title': 'Aptis ESOL International Certificate B2',
+    'education14.institution': 'British Council',
+    'education14.period': '2023',
+    'education14.description': 'Official B2 English level certificate.',
 
     // Testimonials
     'testimonials.title': 'Testimonials',
