@@ -1,28 +1,10 @@
-import { useState } from 'react';
-import { Mail, MapPin, Send, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent } from '@/components/ui/card';
-import { toast } from '@/hooks/use-toast';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const Contact = () => {
-  const { t, language } = useLanguage();
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    message: ''
-  });
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    toast({
-      title: t('contact.form.success.title'),
-      description: t('contact.form.success.description'),
-    });
-    setFormData({ name: '', email: '', message: '' });
-  };
+  const { t } = useLanguage();
 
   const contactInfo = [
     {
@@ -96,7 +78,6 @@ const Contact = () => {
                 </a>
               </Button>
             </div>
-            {/* Contact Form removed */}
           </div>
         </div>
       </div>

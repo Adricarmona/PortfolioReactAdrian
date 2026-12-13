@@ -197,19 +197,6 @@ const translations = {
     'contact.location': 'Ubicación',
     'contact.location.value': 'Málaga - España',
     'contact.download.cv': 'Abrir CV en Drive',
-    'contact.form.name': 'Nombre',
-    'contact.form.name.placeholder': 'Tu nombre',
-    'contact.form.email': 'Email',
-    'contact.form.email.placeholder': 'tu@email.com',
-    'contact.form.message': 'Mensaje',
-    'contact.form.message.placeholder': 'Cuéntame sobre tu proyecto...',
-    'contact.form.submit': 'Enviar mensaje',
-    'contact.form.success.title': '¡Mensaje enviado!',
-    'contact.form.success.description': 'Gracias por contactarme. Te responderé pronto.',
-    
-    // Footer
-    'footer.text': 'Hecho con',
-    'footer.rights': 'Todos los derechos reservados.',
   },
   en: {
     // Navbar
@@ -397,19 +384,6 @@ const translations = {
     'contact.location': 'Location',
     'contact.location.value': 'Malaga - Spain',
     'contact.download.cv': 'Open CV in Drive',
-    'contact.form.name': 'Name',
-    'contact.form.name.placeholder': 'Your name',
-    'contact.form.email': 'Email',
-    'contact.form.email.placeholder': 'your@email.com',
-    'contact.form.message': 'Message',
-    'contact.form.message.placeholder': 'Tell me about your project...',
-    'contact.form.submit': 'Send message',
-    'contact.form.success.title': 'Message sent!',
-    'contact.form.success.description': 'Thanks for contacting me. I\'ll reply soon.',
-    
-    // Footer
-    'footer.text': 'Made with',
-    'footer.rights': 'All rights reserved.',
   },
 };
 
