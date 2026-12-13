@@ -383,7 +383,7 @@ const translations = {
     'testimonials.title': 'Testimonials',
     'testimonials.subtitle': 'What people say about my work',
     
-    'testimonial1.text': 'Adrián is an excellent developer. His mastery of .NET and Angular is impressive, always delivering clean and well-structured code.',
+    'testimonial1.text': 'I\'m convinced that Adrián will bring value to any backend development team he joins, contributing both technically and personally.',
     'testimonial1.author': 'Luciano Miguel Tobaria',
     'testimonial1.role': 'Director PMO Hispasec',
     
@@ -391,7 +391,7 @@ const translations = {
     'contact.title': 'Contact',
     'contact.subtitle': 'Have a project in mind? Let\'s talk!',
     'contact.info.title': 'Contact Information',
-    'contact.info.description': 'I\'m available for freelance and full-time opportunities. Feel free to contact me to discuss your project.',
+    'contact.info.description': 'I\'m available for full-time opportunities. Feel free to contact me.',
     'contact.email': 'Email',
     'contact.phone': 'Phone',
     'contact.location': 'Location',
