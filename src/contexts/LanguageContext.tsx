@@ -388,10 +388,13 @@ const translations = {
 };
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
-  const [language, setLanguage] = useState<Language>('es');
+  const [language, setLanguage] = useState<Language>(() =>
+    localStorage.getItem('language') === 'en' ? 'en' : 'es'
+  );
 
   useEffect(() => {
     document.documentElement.lang = language;
+    localStorage.setItem('language', language);
   }, [language]);
 
   const t = (key: string): string => {
