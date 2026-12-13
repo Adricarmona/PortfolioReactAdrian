@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
+import { readStorage, writeStorage } from '@/lib/storage';
 
 type Language = 'es' | 'en';
 
@@ -389,12 +390,12 @@ const translations = {
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const [language, setLanguage] = useState<Language>(() =>
-    localStorage.getItem('language') === 'en' ? 'en' : 'es'
+    readStorage('language') === 'en' ? 'en' : 'es'
   );
 
   useEffect(() => {
     document.documentElement.lang = language;
-    localStorage.setItem('language', language);
+    writeStorage('language', language);
   }, [language]);
 
   const t = (key: string): string => {

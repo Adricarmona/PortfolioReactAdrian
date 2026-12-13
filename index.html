@@ -21,6 +21,16 @@
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://portfolio-react-adrian.vercel.app/og-image.png" />
+
+    <!-- Aplica el tema antes del primer render para evitar el parpadeo con tema claro guardado. -->
+    <script>
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'dark' || (!theme && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
   </head>
 
   <body>

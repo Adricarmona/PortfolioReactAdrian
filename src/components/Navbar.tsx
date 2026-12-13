@@ -2,11 +2,12 @@ import { useState, useEffect } from 'react';
 import { Moon, Sun, Menu, X, Languages } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { readStorage, writeStorage } from '@/lib/storage';
 
 const Navbar = () => {
   const { language, setLanguage, t } = useLanguage();
   const [isDark, setIsDark] = useState(() => {
-    const stored = localStorage.getItem('theme');
+    const stored = readStorage('theme');
     return stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
   });
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -14,7 +15,7 @@ const Navbar = () => {
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', isDark);
-    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    writeStorage('theme', isDark ? 'dark' : 'light');
   }, [isDark]);
 
   useEffect(() => {
