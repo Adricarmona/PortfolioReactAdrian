@@ -75,6 +75,7 @@ All colors MUST be HSL.
   
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 4rem; /* navbar fijo h-16 */
   }
 }
 
